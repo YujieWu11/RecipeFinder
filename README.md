@@ -1,25 +1,30 @@
 # Recipe Finder (INFO 202 Group Project)
 
-## Current status
-This is an in-progress layout draft, not the final submission. No API is connected, and the website does not retrieve recipes yet.
+Recipe Finder helps users discover meals and learn how to cook them.
 
-## Features completed
-- Four linked HTML pages and a responsive Bootstrap navigation bar
-- Home page with introduction, image, and planned how-it-works cards
-- Search page layout with a meal-name input and Search button
-- Basic JavaScript form interaction that displays the entered name and a coming-soon message
-- Shared custom CSS and mobile-friendly layout
+## API
+- TheMealDB: https://www.themealdb.com/api.php
+- Endpoint: https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
+- The educational demo uses the public test key `1`.
 
-## Remaining tasks
-- Connect a public recipe API as required for the final project
-- Display recipe results, images, ingredients, and instructions
-- Add loading, no-results, and error messages for recipe searches
-- Implement contact form with name, email, message, and validation
-- Add actual team member names, roles, and bios
-- Test on desktop and mobile and finalize documentation
+## Features
+- Home page with an introduction and food image.
+- Search meals by name using JavaScript Fetch and live API data.
+- View meal images, categories, ingredients, and cooking instructions.
+- Loading, empty-result, and error messages.
+- Contact form with name, email, message, and validation. No backend or message storage is included.
+- Team member page and responsive Bootstrap layout with custom CSS.
 
-## How to run
-Open `index.html` in a browser, or use VS Code Live Server. Internet access is required for Bootstrap CDN and the homepage photo. Click "Search Recipes" and enter a meal name. Clicking Search shows a message only; it does not search for recipes.
+## Setup
+1. Download and extract the project folder.
+2. Open `index.html` in a browser, or use VS Code Live Server.
+3. Click Search Recipes and enter a meal name, such as chicken or pasta.
+4. Click View Recipe to see ingredients and instructions.
+
+Internet access is required for TheMealDB, Bootstrap, and the homepage image. No additional installation is required.
 
 ## Group members and roles
-To be completed after verifying each person's contributions. Do not claim unperformed work.
+- Yujie Wu — Developer and Designer.
+
+## Technologies
+HTML, CSS, Bootstrap 5, JavaScript, and Fetch API.
